@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="mr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>चि. सौ. का. अनुष्का & चि. आदित्य | Royal Wedding Invitation (Sample)</title>
+  <meta name="description" content="सस्नेह निमंत्रण — चि. सौ. का. अनुष्का आणि चि. आदित्य यांचा शुभविवाह | २१ फेब्रुवारी २०२७, पुणे" />
+
+  <!-- Open Graph / WhatsApp Preview Metadata -->
+  <meta property="og:title" content="चि. सौ. का. अनुष्का & चि. आदित्य — शुभविवाह निमंत्रण" />
+  <meta property="og:description" content="रविवार, दि. २१ फेब्रुवारी २०२७ • सायंकाळी ६:३० वाजता • रॉयल पॅलेस मॅरेज लॉन्स, पुणे" />
+  <meta property="og:type" content="website" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Three.js for 3D Mirror Palace & Golden Seal Reveal -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- Google Fonts: Playfair Display, Cinzel Decorative, Inter & Noto Serif Devanagari -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@600;700;900&family=Inter:wght@300;400;500;600&family=Noto+Serif+Devanagari:wght@400;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            wineDeep: '#210915',
+            plumRoyal: '#3d0e26',
+            magentaVelvet: '#5c1438',
+            roseVibrant: '#e84a7f',
+            magentaDeep: '#c2185b',
+            lotusBlush: '#ffd1dc',
+            peachSoft: '#ffdfd3',
+            goldChampagne: '#f5c76b',
+            goldAntique: '#d49b35',
+            goldDeep: '#9e6b14',
+            ivoryCream: '#fff8fa',
+          },
+          fontFamily: {
+            display: ['"Cinzel Decorative"', 'serif'],
+            serif: ['"Playfair Display"', '"Noto Serif Devanagari"', 'serif'],
+            marathi: ['"Noto Serif Devanagari"', 'serif'],
+            sans: ['"Inter"', 'sans-serif'],
+          },
+          boxShadow: {
+            roseGlow: '0 0 38px rgba(232, 74, 127, 0.45)',
+            goldGlow: '0 0 35px rgba(245, 199, 107, 0.4)',
+            mirrorCard: '0 22px 55px rgba(20, 4, 12, 0.65), inset 0 1px 0 rgba(255, 209, 220, 0.35)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* ==========================================================================
+       ROYAL ROSE PINK, MAGENTA & CHAMPAGNE GOLD PALACE STYLING
+       ========================================================================== */
+    :root {
+      --gold-grad: linear-gradient(135deg, #9e6b14 0%, #f5c76b 40%, #ffd1dc 65%, #d49b35 100%);
+      --mirror-glass: linear-gradient(155deg, rgba(61, 14, 38, 0.80) 0%, rgba(33, 9, 21, 0.94) 100%);
+    }
+
+    body {
+      background-color: #210915;
+      color: #fff8fa;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Royal Lotus & Sheesh Mahal Rose-Wine Lattice Backdrop */
+    .sheesh-mahal-bg {
+      background-color: #210915;
+      background-image:
+        radial-gradient(circle at 50% 14%, rgba(232, 74, 127, 0.25) 0%, transparent 55%),
+        radial-gradient(circle at 12% 45%, rgba(245, 199, 107, 0.14) 0%, transparent 48%),
+        radial-gradient(circle at 88% 78%, rgba(194, 24, 91, 0.24) 0%, transparent 52%),
+        repeating-linear-gradient(45deg, rgba(255, 209, 220, 0.035) 0px, rgba(255, 209, 220, 0.035) 1px, transparent 1px, transparent 28px),
+        repeating-linear-gradient(-45deg, rgba(245, 199, 107, 0.035) 0px, rgba(245, 199, 107, 0.035) 1px, transparent 1px, transparent 28px);
+    }
+
+    /* Champagne Gold & Rose Foil Text */
+    .gold-foil-text {
+      background: linear-gradient(135deg, #e5a93b 0%, #fff0c2 35%, #ffd1dc 65%, #f5c76b 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 2px 22px rgba(232, 74, 127, 0.35);
+      display: inline-block;
+      padding-top: 0.35em;
+      padding-bottom: 0.15em;
+      line-height: 1.55;
+    }
+
+    /* Rose-Gold Mirror Frame Card */
+    .mirror-frame {
+      background: var(--mirror-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(245, 199, 107, 0.44);
+      position: relative;
+      box-shadow: 0 24px 60px rgba(15, 2, 9, 0.68), inset 0 0 28px rgba(232, 74, 127, 0.15);
+      transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .mirror-frame:hover {
+      border-color: rgba(245, 199, 107, 0.62);
+    }
+
+    .mirror-frame::before {
+      content: '';
+      position: absolute;
+      inset: 6px;
+      border: 1px solid rgba(255, 209, 220, 0.22);
+      border-radius: inherit;
+      pointer-events: none;
+    }
+
+    /* Jharokha Arch Top Accent */
+    .jharokha-arch {
+      border-top-left-radius: 999px;
+      border-top-right-radius: 999px;
+      border-bottom-left-radius: 1.5rem;
+      border-bottom-right-radius: 1.5rem;
+    }
+
+    /* Smooth Reveal Animations */
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-8px) rotate(1.5deg); }
+    }
+    .animate-float-slow {
+      animation: floatSlow 6s ease-in-out infinite;
+    }
+
+    /* Subtle Ambient Floating Petals */
+    @keyframes petalFall {
+      0% { transform: translateY(-10vh) translateX(0) rotate(0deg); opacity: 0; }
+      12% { opacity: 0.7; }
+      88% { opacity: 0.65; }
+      100% { transform: translateY(108vh) translateX(45px) rotate(320deg); opacity: 0; }
+    }
+    .floating-petal {
+      position: fixed;
+      top: -10vh;
+      pointer-events: none;
+      z-index: 5;
+      animation: petalFall linear infinite;
+    }
+
+    /* Opening Curtain Transition */
+    #intro-overlay {
+      transition: opacity 1.15s cubic-bezier(0.4, 0, 0.2, 1), transform 1.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    #intro-overlay.opened {
+      opacity: 0;
+      transform: scale(1.08);
+      pointer-events: none !important;
+      visibility: hidden;
+    }
+    #intro-overlay.opened * {
+      pointer-events: none !important;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #210915; }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #e84a7f, #f5c76b);
+      border-radius: 999px;
+    }
+  </style>
+</head>
+<body class="sheesh-mahal-bg antialiased selection:bg-roseVibrant selection:text-white">
+
+  <!-- Ambient Floating Rose & Gold Petals Container -->
+  <div id="petals-layer" aria-hidden="true"></div>
+
+  <!-- ==========================================================================
+       1. CLIENT CONFIGURATION BLOCK (DEFAULTS + LOCALSTORAGE PERSISTENCE)
+       ========================================================================== -->
+  <script>
+    const DEFAULT_SETTINGS = {
+      invocations: [
+        "|| हर हर महादेव ||",
+        "|| आई एकविरामाता प्रसन्न ||",
+        "|| जय बजरंगवली ||"
+      ],
+      brideTitle: "चि. सौ. का. अनुष्का",
+      brideEnglish: "Anushka",
+      brideLineage: "कै. सुमन व श्री. रमेशराव देशमुख यांची नात",
+      brideParents: "सौ. कविता व श्री. विजय रमेशराव देशमुख",
+      brideOrigin: "रा. कोथरूड, पुणे यांची कन्या",
+
+      groomTitle: "चि. आदित्य",
+      groomEnglish: "Aaditya",
+      groomLineage: "श्रीमती मीरा व श्री. प्रभाकर कुलकर्णी यांचा नातू",
+      groomParents: "सौ. सुप्रिया व श्री. संजय प्रभाकर कुलकर्णी",
+      groomOrigin: "रा. गंगापूर रोड, नाशिक यांचा पुत्र",
+
+      weddingDateISO: "2027-02-21T18:30:00+05:30",
+      weddingDateLabel: "Sunday, 21 February 2027 • 6:30 PM",
+      weddingDateMarathi: "रविवार, दि. २१/०२/२०२७",
+      weddingTimeMarathi: "सायंकाळी ६:३० वाजता (शुभमुहूर्त) • 6:30 PM",
+
+      venueNameMarathi: "रॉयल पॅलेस मॅरेज लॉन्स (Royal Palace Lawns)",
+      venueAddressMarathi: "महात्मा गांधी रोड, कोथरूड, पुणे - ४११०३८",
+      venueAddressEnglish: "MG Road, Kothrud, Pune - 411038 (Sample Venue)",
+      googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=Kothrud+Pune+Maharashtra",
+
+      residenceAddressMarathi: "शांती निवास, स्नेह नगर, कोथरूड, पुणे - ४११०३८",
+      contact1Name: "श्री. विजय देशमुख",
+      contact1Phone: "9800000001",
+      contact2Name: "श्री. संजय कुलकर्णी",
+      contact2Phone: "9800000002",
+
+      whatsappNumber: "919800000001",
+
+      // Local asset defaults bundled alongside index.html when deployed
+      photo1: "couple-1.jpg",
+      photo2: "couple-2.jpg",
+      photo2Caption: "Forever Begins • २१.०२.२०२७",
+
+      customSongUrl: "wedding-song.mp3",
+      songTitle: "Sajiri Gojiri • Royal Wedding Song",
+
+      photos: {
+        photo1: "couple-1.jpg",
+        photo2: "couple-2.jpg",
+        photo2Caption: "Forever Begins • २१.०२.२०२७"
+      },
+      audio: {
+        customSongUrl: "wedding-song.mp3",
+        songTitle: "Sajiri Gojiri • Royal Wedding Song"
+      }
+    };
+
+    // These always use the hardcoded values, even if the browser has old saved data
+    const LOCKED_KEYS = ["photo1", "photo2", "photo2Caption", "customSongUrl", "songTitle", "photos", "audio"];
+
+    function loadSettings() {
+      try {
+        const saved = localStorage.getItem("royal_wedding_sample_invite_v1");
+        const merged = saved ? { ...DEFAULT_SETTINGS, ...JSON.parse(saved) } : { ...DEFAULT_SETTINGS };
+        LOCKED_KEYS.forEach(k => { merged[k] = DEFAULT_SETTINGS[k]; });
+        return merged;
+      } catch (e) {
+        return { ...DEFAULT_SETTINGS };
+      }
+    }
+
+    let INVITE_SETTINGS = loadSettings();
+  </script>
+
+  <!-- ==========================================================================
+       2. TAP-TO-OPEN 3D ROYAL ROSE-GOLD MEDALLION & PETAL OVERLAY
+       ========================================================================== -->
+  <div id="intro-overlay" class="fixed inset-0 z-50 flex flex-col items-center justify-between bg-[#19050f] overflow-hidden select-none">
+    <!-- 3D Three.js Canvas -->
+    <canvas id="palace-canvas" class="absolute inset-0 w-full h-full block cursor-pointer"></canvas>
+
+    <!-- Radial Rose-Gold Light Burst -->
+    <div id="intro-light-burst" class="pointer-events-none absolute inset-0 opacity-30 transition-all duration-1000"
+         style="background: radial-gradient(circle at 50% 48%, rgba(232, 74, 127, 0.72) 0%, rgba(245, 199, 107, 0.28) 38%, transparent 72%);">
+    </div>
+
+    <!-- Top Sacred Blessing on Curtain -->
+    <div class="relative z-10 pt-6 sm:pt-10 px-4 text-center pointer-events-none">
+      <p class="font-marathi text-xs sm:text-sm tracking-widest text-goldChampagne mb-1.5">
+        || श्री गणेशाय नमः ||
+      </p>
+      <p id="curtain-guest-badge" class="inline-block px-4 py-1 rounded-full border border-lotusBlush/45 bg-wineDeep/75 backdrop-blur-md text-xs sm:text-sm text-lotusBlush font-medium tracking-wide shadow-lg">
+        सस्नेह निमंत्रण • Honoured Guest
+      </p>
+      <h1 class="mt-2 font-marathi text-2xl sm:text-3xl font-bold gold-foil-text leading-relaxed pt-4">
+        चि. सौ. का. अनुष्का &amp; चि. आदित्य
+      </h1>
+    </div>
+
+    <!-- Center Shree Ganesha Medallion & Tap Prompt -->
+    <div id="tap-prompt-container" class="relative z-10 flex flex-col items-center justify-center text-center px-6 pointer-events-none transition-all duration-700">
+      <div id="ganpati-open-trigger"
+           class="pointer-events-auto mb-5 w-40 h-40 sm:w-48 sm:h-48 rounded-full overflow-hidden border-2 border-goldChampagne/85 bg-[#4a0b15] shadow-goldGlow cursor-pointer hover:scale-105 active:scale-95 transition-transform duration-300 animate-float-slow">
+        <img src="ganpati.jpg"
+             alt="श्री गणेशाय नमः"
+             class="w-full h-full object-cover scale-[1.09] select-none" />
+      </div>
+      <button id="open-invite-btn" type="button"
+              class="pointer-events-auto group relative px-7 py-3.5 rounded-full border border-goldChampagne/85 bg-gradient-to-r from-plumRoyal/95 via-magentaDeep/90 to-plumRoyal/95 backdrop-blur-md text-ivoryCream font-serif tracking-widest uppercase text-xs sm:text-sm shadow-roseGlow hover:scale-105 active:scale-95 transition-all duration-300">
+        <span class="relative z-10 flex items-center gap-2.5">
+          <span class="inline-block w-2.5 h-2.5 rounded-full bg-goldChampagne animate-ping"></span>
+          स्पर्श करा • Open Invitation
+        </span>
+      </button>
+      <p class="mt-2.5 text-[11px] sm:text-xs text-lotusBlush/85 tracking-wider">
+        Music &amp; 3D Rose-Gold Reveal Enabled
+      </p>
+    </div>
+
+    <!-- Bottom Monogram -->
+    <div class="relative z-10 pb-6 sm:pb-8 text-center pointer-events-none">
+      <p class="font-display text-sm sm:text-base tracking-[0.28em] text-goldChampagne/85">
+        A &amp; A • 21.02.2027
+      </p>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       3. FLOATING TOP SOUND & PERSONALIZED GUEST BAR
+       ========================================================================== -->
+  <header class="sticky top-0 z-30 border-b border-lotusBlush/20 bg-wineDeep/88 backdrop-blur-md">
+    <div class="max-w-3xl mx-auto px-4 py-2.5 flex items-center justify-between gap-2">
+      <!-- Personalized Guest Pill -->
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="text-roseVibrant text-sm">🪷</span>
+        <p id="header-guest-name" class="text-xs sm:text-sm text-ivoryCream/95 truncate font-medium">
+          निमंत्रित: <span class="text-goldChampagne font-semibold">सस्नेह निमंत्रण</span>
+        </p>
+      </div>
+
+      <!-- Music Toggle & Quick Venue Shortcut -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="audio-toggle-btn" type="button" aria-label="Toggle Wedding Music"
+                class="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-lotusBlush/40 bg-plumRoyal/85 text-lotusBlush text-xs font-medium hover:bg-magentaVelvet transition">
+          <span id="audio-icon">🔇</span>
+          <span id="audio-label" class="hidden sm:inline">Music Off</span>
+        </button>
+        <a href="#venue-section"
+           class="px-3.5 py-1.5 rounded-full bg-gradient-to-r from-roseVibrant via-magentaDeep to-goldAntique text-white font-semibold text-xs shadow hover:brightness-110 transition">
+          📍 Venue
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hidden HTML5 Audio Player -->
+  <audio id="bg-mp3-player" loop preload="auto"></audio>
+
+  <!-- ==========================================================================
+       4. MAIN SCROLL STORYTELLING INVITATION
+       ========================================================================== -->
+  <main class="relative z-10 max-w-2xl mx-auto px-4 sm:px-6 pt-6 pb-28 space-y-10 sm:space-y-14">
+
+    <!-- SECTION A: SACRED INVOCATIONS & GANESHA BLESSING -->
+    <section class="reveal-section mirror-frame jharokha-arch px-5 sm:px-10 pt-10 pb-9 text-center">
+      <div class="flex justify-center mb-4 animate-float-slow">
+        <svg class="w-48 sm:w-64 h-10 text-goldChampagne" viewBox="0 0 260 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 6 Q 65 36, 130 12 Q 195 36, 255 6" stroke="currentColor" stroke-width="1.5" fill="none" />
+          <path d="M5 10 Q 65 40, 130 16 Q 195 40, 255 10" stroke="#ffd1dc" stroke-width="0.9" stroke-dasharray="3 3" fill="none" />
+          <circle cx="130" cy="14" r="4.5" fill="#e84a7f" />
+          <circle cx="65" cy="24" r="3" fill="#ffd1dc" />
+          <circle cx="195" cy="24" r="3" fill="#ffd1dc" />
+          <path d="M130 18 L125 30 L130 36 L135 30 Z" fill="#f5c76b" />
+        </svg>
+      </div>
+
+      <div id="invocations-bar" class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-xs sm:text-sm font-marathi font-semibold text-goldChampagne tracking-wide mb-5">
+        <span>|| हर हर महादेव ||</span>
+        <span>|| आई एकविरामाता प्रसन्न ||</span>
+        <span>|| जय बजरंगवली ||</span>
+      </div>
+
+      <div class="mx-auto w-16 h-16 sm:w-20 sm:h-20 rounded-full border border-lotusBlush/50 bg-gradient-to-b from-plumRoyal to-wineDeep flex items-center justify-center mb-5 shadow-roseGlow">
+        <svg class="w-10 h-10 sm:w-12 sm:h-12 text-goldChampagne" viewBox="0 0 64 64" fill="none">
+          <circle cx="32" cy="32" r="28" stroke="#ffd1dc" stroke-width="1" stroke-dasharray="2 3" />
+          <path d="M22 44 H42 L39 50 H25 Z" fill="currentColor" opacity="0.9" />
+          <path d="M21 32 C21 24, 43 24, 43 32 C43 40, 38 43, 32 43 C26 43, 21 40, 21 32 Z" stroke="currentColor" stroke-width="1.8" fill="rgba(232,74,127,0.28)" />
+          <path d="M26 25 C22 18, 17 19, 16 22 M38 25 C42 18, 47 19, 48 22 M32 24 C32 15, 32 13, 32 11" stroke="#ffd1dc" stroke-width="1.6" stroke-linecap="round" />
+          <circle cx="32" cy="33" r="3.5" fill="#e84a7f" />
+        </svg>
+      </div>
+
+      <p class="font-marathi text-base sm:text-lg font-semibold text-lotusBlush mb-2">
+        सस्नेह निमंत्रण
+      </p>
+      <p class="font-marathi text-sm sm:text-base text-ivoryCream/95 leading-relaxed max-w-lg mx-auto">
+        वि. वि. कुलस्वामीनी व कुलदैवत तसेच आई वडिलांच्या कृपा आर्शीवादाने आमच्या येथे मंगलकार्य योग घडून येत आहे.
+      </p>
+      <p class="mt-2 font-serif italic text-xs sm:text-sm text-goldChampagne/85">
+        With the divine grace of our Kuladevata and the blessings of our elders, two vibrant traditions unite as one.
+      </p>
+    </section>
+
+    <!-- SECTION B: BRIDE & GROOM ROYAL UNION -->
+    <section class="reveal-section mirror-frame rounded-3xl px-5 sm:px-9 py-9 sm:py-11 text-center">
+      <div class="space-y-1 my-2">
+        <h2 id="ui-bride-title" class="font-marathi text-3xl sm:text-4xl md:text-5xl font-bold gold-foil-text leading-relaxed pt-4">
+          चि. सौ. का. अनुष्का
+        </h2>
+        <p id="ui-bride-en" class="font-display text-sm sm:text-base tracking-[0.25em] text-lotusBlush uppercase">
+          Anushka
+        </p>
+
+        <div class="py-3 flex items-center justify-center gap-3">
+          <span class="h-[1px] w-12 sm:w-20 bg-gradient-to-r from-transparent via-roseVibrant to-goldChampagne"></span>
+          <span class="w-9 h-9 rounded-full border border-goldChampagne/70 bg-plumRoyal flex items-center justify-center text-lotusBlush font-serif italic text-lg shadow-roseGlow">
+            &amp;
+          </span>
+          <span class="h-[1px] w-12 sm:w-20 bg-gradient-to-l from-transparent via-roseVibrant to-goldChampagne"></span>
+        </div>
+
+        <h2 id="ui-groom-title" class="font-marathi text-3xl sm:text-4xl md:text-5xl font-bold gold-foil-text leading-relaxed pt-4">
+          चि. आदित्य
+        </h2>
+        <p id="ui-groom-en" class="font-display text-sm sm:text-base tracking-[0.25em] text-lotusBlush uppercase">
+          Aaditya
+        </p>
+      </div>
+
+      <!-- Two-Column Family Lineage Cards -->
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5 text-left">
+        <div class="rounded-2xl border border-lotusBlush/35 bg-wineDeep/75 p-5 relative overflow-hidden">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-[11px] uppercase tracking-widest text-roseVibrant font-bold">वधू • The Bride</span>
+            <span class="text-lotusBlush text-sm">🪷</span>
+          </div>
+          <h3 id="ui-bride-card-title" class="font-marathi text-xl font-bold text-goldChampagne mb-2">
+            चि. सौ. का. अनुष्का
+          </h3>
+          <p class="font-marathi text-xs sm:text-sm text-ivoryCream/90 leading-relaxed">
+            <span id="ui-bride-lineage">कै. सुमन व श्री. रमेशराव देशमुख यांची नात</span><br />
+            व <span id="ui-bride-parents" class="text-lotusBlush font-semibold">सौ. कविता व श्री. विजय रमेशराव देशमुख</span><br />
+            (<span id="ui-bride-origin">रा. कोथरूड, पुणे यांची कन्या</span>)
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-lotusBlush/35 bg-wineDeep/75 p-5 relative overflow-hidden">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-[11px] uppercase tracking-widest text-roseVibrant font-bold">वर • The Groom</span>
+            <span class="text-goldChampagne text-sm">👑</span>
+          </div>
+          <h3 id="ui-groom-card-title" class="font-marathi text-xl font-bold text-goldChampagne mb-2">
+            चि. आदित्य
+          </h3>
+          <p class="font-marathi text-xs sm:text-sm text-ivoryCream/90 leading-relaxed">
+            <span id="ui-groom-lineage">श्रीमती मीरा व श्री. प्रभाकर कुलकर्णी यांचा नातू</span><br />
+            व <span id="ui-groom-parents" class="text-lotusBlush font-semibold">सौ. सुप्रिया व श्री. संजय प्रभाकर कुलकर्णी</span><br />
+            (<span id="ui-groom-origin">रा. गंगापूर रोड, नाशिक यांचा पुत्र</span>)
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-7 pt-6 border-t border-lotusBlush/20">
+        <p class="font-marathi text-sm sm:text-base text-ivoryCream/95 leading-relaxed">
+          यांचा शुभविवाह मराठी तिथी नुसार दिनांक <span class="text-goldChampagne font-bold">२१/०२/२०२७</span> सायंकाळी <span class="text-goldChampagne font-bold">६.३०</span> या शुभमुहूर्तावर योजला आहे. तरी आपण सहकुटुंब, सहपरिवार व मित्रमंडळीसह शुभविवाहास उपस्थित राहून वधू-वरास शुभाशिर्वाद द्यावेत ही नम्र विनंती.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION C: COUPLE PORTRAIT GALLERY WITH FULLSCREEN LIGHTBOX -->
+    <section class="reveal-section space-y-5">
+      <div class="text-center">
+        <p class="text-xs uppercase tracking-[0.25em] text-roseVibrant font-semibold">Royal Floral Portraits</p>
+        <h2 class="font-serif text-2xl sm:text-3xl text-ivoryCream mt-1">
+          Our Story in Frames
+        </h2>
+        <p class="text-[11px] text-lotusBlush/75 mt-1">Tap any portrait to view full-screen</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+        <figure onclick="openLightbox('couple-img-1', 'Two Hearts, One Journey • Royal Wedding')"
+                class="mirror-frame rounded-3xl p-3 group cursor-pointer">
+          <div class="relative aspect-[3/4] w-full rounded-2xl overflow-hidden bg-wineDeep border border-lotusBlush/40">
+            <img id="couple-img-1"
+                 src="couple-1.jpg"
+                 alt="Anushka and Aaditya Dancing Together"
+                 onerror="this.onerror=null; this.src='https://placehold.co/600x800/3d0e26/ffd1dc?text=Anushka+%26+Aaditya%0ACouple+Portrait+1';"
+                 class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" />
+            <div class="absolute inset-0 bg-gradient-to-t from-wineDeep/85 via-transparent to-transparent"></div>
+            <figcaption class="absolute bottom-3 left-3 right-3 text-center">
+              <p class="font-serif italic text-xs sm:text-sm text-goldChampagne">
+                Two Hearts, One Journey
+              </p>
+            </figcaption>
+          </div>
+        </figure>
+
+        <figure onclick="openLightbox('couple-img-2', 'Forever Begins • २१ फेब्रुवारी २०२७')"
+                class="mirror-frame rounded-3xl p-3 group cursor-pointer">
+          <div class="relative aspect-[3/4] w-full rounded-2xl overflow-hidden bg-wineDeep border border-lotusBlush/40">
+            <img id="couple-img-2"
+                 src="couple-2.jpg"
+                 alt="Anushka and Aaditya Close Portrait"
+                 onerror="this.onerror=null; this.src='https://placehold.co/600x800/5c1438/f5c76b?text=Anushka+%26+Aaditya%0ACouple+Portrait+2';"
+                 class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" />
+            <div class="absolute inset-0 bg-gradient-to-t from-wineDeep/85 via-transparent to-transparent"></div>
+            <figcaption class="absolute bottom-3 left-3 right-3 text-center">
+              <p class="font-serif italic text-xs sm:text-sm text-lotusBlush">
+                Forever Begins • २१.०२.२०२७
+              </p>
+            </figcaption>
+          </div>
+        </figure>
+      </div>
+
+      <div class="text-center">
+        <button type="button" onclick="document.getElementById('studio-drawer').classList.remove('hidden')"
+                class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-lotusBlush/45 bg-plumRoyal/85 hover:bg-magentaDeep/80 text-lotusBlush text-xs font-medium transition shadow">
+          <span>📸</span>
+          <span>Tap here to load your 2 couple photos &amp; wedding song</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- SECTION D: LIVE WEDDING COUNTDOWN -->
+    <section class="reveal-section mirror-frame rounded-3xl px-5 sm:px-8 py-8 text-center">
+      <p class="text-xs uppercase tracking-[0.25em] text-roseVibrant font-semibold mb-1">
+        शुभमुहूर्ताची प्रतीक्षा • Counting Down To
+      </p>
+      <h2 id="ui-countdown-label" class="font-serif text-xl sm:text-2xl text-ivoryCream mb-6">
+        Sunday, 21 February 2027 • 6:30 PM
+      </h2>
+
+      <div id="countdown-grid" class="grid grid-cols-4 gap-2.5 sm:gap-4 max-w-md mx-auto">
+        <div class="rounded-2xl border border-lotusBlush/35 bg-wineDeep/85 py-3.5 px-2">
+          <span id="cd-days" class="block font-display text-2xl sm:text-3xl font-bold text-goldChampagne">00</span>
+          <span class="text-[10px] sm:text-xs uppercase tracking-wider text-lotusBlush/80">Days</span>
+        </div>
+        <div class="rounded-2xl border border-lotusBlush/35 bg-wineDeep/85 py-3.5 px-2">
+          <span id="cd-hours" class="block font-display text-2xl sm:text-3xl font-bold text-goldChampagne">00</span>
+          <span class="text-[10px] sm:text-xs uppercase tracking-wider text-lotusBlush/80">Hours</span>
+        </div>
+        <div class="rounded-2xl border border-lotusBlush/35 bg-wineDeep/85 py-3.5 px-2">
+          <span id="cd-mins" class="block font-display text-2xl sm:text-3xl font-bold text-goldChampagne">00</span>
+          <span class="text-[10px] sm:text-xs uppercase tracking-wider text-lotusBlush/80">Mins</span>
+        </div>
+        <div class="rounded-2xl border border-lotusBlush/35 bg-wineDeep/85 py-3.5 px-2">
+          <span id="cd-secs" class="block font-display text-2xl sm:text-3xl font-bold text-roseVibrant">00</span>
+          <span class="text-[10px] sm:text-xs uppercase tracking-wider text-lotusBlush/80">Secs</span>
+        </div>
+      </div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+        <a id="google-calendar-btn" href="#" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-goldChampagne/60 bg-plumRoyal/90 hover:bg-magentaVelvet text-goldChampagne text-xs sm:text-sm font-medium transition shadow">
+          <span>📅</span>
+          <span>Google Calendar</span>
+        </a>
+        <button id="download-ics-btn" type="button"
+                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-lotusBlush/50 bg-wineDeep/90 hover:bg-plumRoyal text-lotusBlush text-xs sm:text-sm font-medium transition shadow">
+          <span>⬇️</span>
+          <span>Save .ICS Invite</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- SECTION E: AUSPICIOUS EVENTS TIMELINE -->
+    <section class="reveal-section space-y-5">
+      <div class="text-center">
+        <p class="text-xs uppercase tracking-[0.25em] text-roseVibrant font-semibold">मांगलिक कार्यक्रम</p>
+        <h2 class="font-serif text-2xl sm:text-3xl text-ivoryCream mt-1">
+          Wedding Celebrations
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 gap-5">
+        <div class="mirror-frame rounded-3xl p-6 sm:p-7 border-l-4 border-l-goldChampagne">
+          <div class="mb-2">
+            <span class="inline-block px-3 py-0.5 rounded-full bg-goldChampagne/20 border border-goldChampagne/40 text-goldChampagne text-xs font-medium mb-2">
+              🌼 हळद समारंभ • Haldi Ceremony
+            </span>
+            <h3 class="font-marathi text-2xl font-bold text-lotusBlush">
+              शनिवार, दि. २०/०२/२०२७
+            </h3>
+            <p class="text-xs sm:text-sm text-ivoryCream/80">
+              Saturday, 20 February 2027 • Morning Onwards
+            </p>
+          </div>
+          <p class="font-marathi text-xs sm:text-sm text-ivoryCream/95 mt-2">
+            📍 स्थळ: शांती निवास, स्नेह नगर, कोथरूड, पुणे - ४११०३८
+          </p>
+        </div>
+
+        <div class="mirror-frame rounded-3xl p-6 sm:p-7 border-l-4 border-l-roseVibrant">
+          <div class="mb-2">
+            <span class="inline-block px-3 py-0.5 rounded-full bg-roseVibrant/25 border border-lotusBlush/45 text-lotusBlush text-xs font-medium mb-2">
+              🔥 शुभविवाह सोहळा • Royal Wedding
+            </span>
+            <h3 id="ui-wedding-date-mr" class="font-marathi text-2xl font-bold text-goldChampagne">
+              रविवार, दि. २१/०२/२०२७
+            </h3>
+            <p id="ui-wedding-time-mr" class="font-marathi text-sm sm:text-base font-semibold text-lotusBlush mt-0.5">
+              सायंकाळी ६:३० वाजता (शुभमुहूर्त) • 6:30 PM
+            </p>
+          </div>
+          <p class="font-marathi text-xs sm:text-sm text-ivoryCream/95 mt-2">
+            📍 विवाह स्थळ: रॉयल पॅलेस मॅरेज लॉन्स, महात्मा गांधी रोड, कोथरूड, पुणे
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION F: VENUE & RESIDENCE WITH GOOGLE MAPS -->
+    <section id="venue-section" class="reveal-section mirror-frame rounded-3xl p-6 sm:p-8 space-y-6">
+      <div class="text-center">
+        <p class="text-xs uppercase tracking-[0.25em] text-roseVibrant font-semibold">विवाह स्थळ व निवास</p>
+        <h2 class="font-serif text-2xl sm:text-3xl text-ivoryCream mt-1">
+          Venue &amp; Directions
+        </h2>
+      </div>
+
+      <div class="rounded-2xl border border-lotusBlush/35 bg-wineDeep/80 p-5 text-center space-y-3">
+        <span class="inline-block px-3 py-1 rounded-full bg-roseVibrant/25 text-lotusBlush text-xs font-semibold">
+          विवाह स्थळ • Wedding Venue
+        </span>
+        <h3 id="ui-venue-name" class="font-marathi text-xl sm:text-2xl font-bold text-goldChampagne">
+          रॉयल पॅलेस मॅरेज लॉन्स (Royal Palace Lawns)
+        </h3>
+        <p id="ui-venue-address-mr" class="font-marathi text-sm text-ivoryCream/95 leading-relaxed">
+          महात्मा गांधी रोड, कोथरूड, पुणे - ४११०३८
+        </p>
+        <p id="ui-venue-address-en" class="text-xs text-lotusBlush/80">
+          MG Road, Kothrud, Pune - 411038 (Sample Venue)
+        </p>
+        <div class="mt-3 rounded-xl overflow-hidden border border-lotusBlush/30 bg-plumRoyal/40">
+          <iframe title="Sample Wedding Venue Map"
+                  src="https://maps.google.com/maps?q=Kothrud+Pune+Maharashtra&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                  class="w-full h-48 sm:h-56 border-0"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="pt-2">
+          <a id="ui-maps-btn" href="https://www.google.com/maps/search/?api=1&query=Kothrud+Pune+Maharashtra"
+             target="_blank" rel="noopener noreferrer"
+             class="relative z-10 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-roseVibrant via-magentaDeep to-goldAntique text-white font-semibold text-xs sm:text-sm shadow-roseGlow hover:scale-[1.02] transition">
+            <span>📍</span>
+            <span>Open in Google Maps</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="rounded-2xl border border-lotusBlush/25 bg-wineDeep/65 p-4">
+          <p class="font-marathi text-xs font-bold text-roseVibrant uppercase tracking-wider mb-1.5">
+            🏠 निवास स्थान (Residence)
+          </p>
+          <p id="ui-residence" class="font-marathi text-xs sm:text-sm text-ivoryCream/90 leading-relaxed">
+            शांती निवास, स्नेह नगर, कोथरूड, पुणे - ४११०३८
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-lotusBlush/25 bg-wineDeep/65 p-4 flex flex-col justify-between">
+          <div>
+            <p class="font-marathi text-xs font-bold text-roseVibrant uppercase tracking-wider mb-2">
+              📞 आपले नम्र • Contact
+            </p>
+            <ul class="space-y-2 text-xs sm:text-sm font-marathi">
+              <li class="flex items-center justify-between">
+                <span id="ui-c1-name">श्री. विजय देशमुख</span>
+                <a id="ui-c1-phone" href="tel:+919800000001" class="text-goldChampagne hover:underline font-sans font-medium">9800000001</a>
+              </li>
+              <li class="flex items-center justify-between">
+                <span id="ui-c2-name">श्री. संजय कुलकर्णी</span>
+                <a id="ui-c2-phone" href="tel:+919800000002" class="text-goldChampagne hover:underline font-sans font-medium">9800000002</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION G: SOCIAL AWARENESS MESSAGE -->
+    <section id="social-pledge-section" class="reveal-section mirror-frame rounded-3xl p-6 sm:p-8 text-center space-y-5">
+      <div>
+        <p class="text-xs uppercase tracking-[0.25em] text-roseVibrant font-semibold">सामाजिक संदेश • Social Awareness</p>
+        <h2 class="font-marathi text-xl sm:text-2xl font-bold text-goldChampagne mt-1.5">
+          संकल्प एका सुजाण सोहळ्याचा
+        </h2>
+        <p class="font-marathi text-xs sm:text-sm text-ivoryCream/90 mt-2 max-w-lg mx-auto leading-relaxed">
+          आपली स्नेहपूर्ण उपस्थिती आणि शुभाशिर्वाद हाच आमचा खरा आहेर आहे. या मंगल प्रसंगी आपण सर्व मिळून एक छोटासा सामाजिक संकल्प करूया:
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 text-left">
+        <div class="rounded-2xl border border-goldChampagne/35 bg-wineDeep/80 p-4 space-y-1.5">
+          <p class="font-marathi text-sm font-bold text-goldChampagne">🌾 अन्न हे पूर्णब्रह्म</p>
+          <p class="font-marathi text-xs text-ivoryCream/90 leading-relaxed">
+            ताटात हवे तेवढेच वाढून घ्या — अन्नाचा एकही कण वाया जाऊ देऊ नका.
+          </p>
+          <p class="text-[11px] text-lotusBlush/75">Zero Food Waste</p>
+        </div>
+
+        <div class="rounded-2xl border border-goldChampagne/35 bg-wineDeep/80 p-4 space-y-1.5">
+          <p class="font-marathi text-sm font-bold text-goldChampagne">🌱 वृक्षसंवर्धन संकल्प</p>
+          <p class="font-marathi text-xs text-ivoryCream/90 leading-relaxed">
+            नवदांपत्याच्या शुभाशीर्वादासाठी एक रोप लावा व निसर्ग जपण्याचा संकल्प करा.
+          </p>
+          <p class="text-[11px] text-lotusBlush/75">Plant a Tree • Save Nature</p>
+        </div>
+
+        <div class="rounded-2xl border border-goldChampagne/35 bg-wineDeep/80 p-4 space-y-1.5">
+          <p class="font-marathi text-sm font-bold text-goldChampagne">⛑️ सुरक्षित प्रवास</p>
+          <p class="font-marathi text-xs text-ivoryCream/90 leading-relaxed">
+            समारंभानंतर घरी परतताना वेगमर्यादा पाळा — हेल्मेट व सीटबेल्ट अवश्य वापरा.
+          </p>
+          <p class="text-[11px] text-lotusBlush/75">Drive Safe • Value Life</p>
+        </div>
+      </div>
+
+      <p class="font-marathi text-xs text-lotusBlush/85 pt-1">
+        🪷 छोटे पाऊल, मोठा बदल — समाजहितासाठी देशमुख व कुलकर्णी परिवारातर्फे सस्नेह आवाहन 🪷
+      </p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-center pt-4 pb-8 space-y-2">
+      <p class="font-display text-lg tracking-[0.25em] gold-foil-text">
+        ANUSHKA &amp; AADITYA
+      </p>
+      <p class="font-marathi text-xs text-lotusBlush/80">
+        || शुभम भवतु || • २१ फेब्रुवारी २०२७ • पुणे
+      </p>
+    </footer>
+  </main>
+
+  <!-- Full-Screen Photo Lightbox -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-black/92 backdrop-blur-md flex flex-col items-center justify-center p-4" onclick="closeLightbox()">
+    <button type="button" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-plumRoyal border border-goldChampagne/60 text-goldChampagne text-lg flex items-center justify-center">✕</button>
+    <img id="lightbox-img" src="" alt="Portrait Preview" class="max-h-[82vh] max-w-[92vw] rounded-2xl border-2 border-goldChampagne/60 shadow-roseGlow object-contain" />
+    <p id="lightbox-caption" class="mt-4 font-serif italic text-sm text-goldChampagne text-center"></p>
+  </div>
+
+  <!-- ==========================================================================
+       5. PROMINENT FLOATING "CUSTOMIZE PHOTOS & SONG" PILL & ADMIN DRAWER
+       ========================================================================== -->
+  <button id="studio-toggle-btn" type="button" title="Upload Couple Photos, Song & Edit Details"
+          class="fixed bottom-4 left-4 z-40 px-4 py-2.5 rounded-full border border-goldChampagne/65 bg-gradient-to-r from-plumRoyal/95 via-magentaDeep/95 to-plumRoyal/95 backdrop-blur-md text-ivoryCream hover:scale-105 flex items-center gap-2 shadow-roseGlow text-xs font-semibold transition">
+    <span>✨</span>
+    <span>Customize Photos &amp; Song</span>
+  </button>
+
+  <div id="studio-drawer" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-end sm:items-center justify-center p-4">
+    <div class="mirror-frame rounded-3xl w-full max-w-lg max-h-[88vh] overflow-y-auto p-6 space-y-5">
+      <div class="flex items-center justify-between border-b border-lotusBlush/25 pb-3">
+        <div>
+          <h3 class="font-serif text-lg text-goldChampagne font-bold">Customize Photos, Song &amp; Details</h3>
+          <p class="text-[11px] text-lotusBlush/80">Changes save automatically in your browser</p>
+        </div>
+        <button id="studio-close-btn" type="button" class="w-8 h-8 rounded-full bg-wineDeep text-ivoryCream hover:text-goldChampagne">✕</button>
+      </div>
+
+      <!-- 1. Photo Loaders -->
+      <div class="space-y-2.5">
+        <p class="text-xs font-semibold text-roseVibrant uppercase tracking-wider">1. Couple Photos (Instant Preview)</p>
+        <div class="grid grid-cols-2 gap-3">
+          <label class="block p-3 rounded-xl border border-dashed border-goldChampagne/60 bg-wineDeep/80 text-center cursor-pointer hover:border-roseVibrant transition">
+            <span class="block text-xs text-goldChampagne font-semibold">📸 Choose Photo 1</span>
+            <span class="block text-[10px] text-lotusBlush/75 mt-0.5">Dancing / Full Portrait</span>
+            <input id="upload-photo-1" type="file" accept="image/*" class="hidden" />
+          </label>
+          <label class="block p-3 rounded-xl border border-dashed border-goldChampagne/60 bg-wineDeep/80 text-center cursor-pointer hover:border-roseVibrant transition">
+            <span class="block text-xs text-goldChampagne font-semibold">📸 Choose Photo 2</span>
+            <span class="block text-[10px] text-lotusBlush/75 mt-0.5">Close-up Portrait</span>
+            <input id="upload-photo-2" type="file" accept="image/*" class="hidden" />
+          </label>
+        </div>
+      </div>
+
+      <!-- 2. Wedding Song Loader -->
+      <div class="space-y-2">
+        <p class="text-xs font-semibold text-roseVibrant uppercase tracking-wider">2. Wedding Song (.MP3 / .WAV)</p>
+        <label class="block p-3 rounded-xl border border-dashed border-goldChampagne/60 bg-wineDeep/80 text-center cursor-pointer hover:border-roseVibrant transition">
+          <span class="block text-xs text-goldChampagne font-semibold">🎵 Select Audio File from Device</span>
+          <span class="block text-[10px] text-lotusBlush/75 mt-0.5">Plays immediately &amp; replaces default track</span>
+          <input id="upload-song" type="file" accept="audio/*" class="hidden" />
+        </label>
+      </div>
+
+      <!-- 3. Quick Edit Wedding Info -->
+      <div class="space-y-2.5 border-t border-lotusBlush/20 pt-4">
+        <p class="text-xs font-semibold text-roseVibrant uppercase tracking-wider">3. Edit Wedding Details</p>
+        <div class="grid grid-cols-2 gap-2.5">
+          <input id="edit-bride-title" type="text" placeholder="Bride Marathi Name" class="px-3 py-2 rounded-lg bg-wineDeep border border-lotusBlush/35 text-xs text-ivoryCream" />
+          <input id="edit-groom-title" type="text" placeholder="Groom Marathi Name" class="px-3 py-2 rounded-lg bg-wineDeep border border-lotusBlush/35 text-xs text-ivoryCream" />
+        </div>
+        <input id="edit-venue-name" type="text" placeholder="Venue Name" class="w-full px-3 py-2 rounded-lg bg-wineDeep border border-lotusBlush/35 text-xs text-ivoryCream" />
+        <button id="save-admin-settings-btn" type="button" class="w-full py-2 rounded-xl bg-gradient-to-r from-roseVibrant to-goldAntique text-white font-semibold text-xs hover:brightness-110">
+          Save Changes
+        </button>
+      </div>
+
+      <!-- 4. Personalized Guest Link Generator -->
+      <div class="space-y-2.5 border-t border-lotusBlush/20 pt-4">
+        <p class="text-xs font-semibold text-roseVibrant uppercase tracking-wider">4. Personalized Guest Link Generator (?to=)</p>
+        <div class="flex gap-2">
+          <input id="guest-link-input" type="text" placeholder="e.g. Sharma Family"
+                 class="flex-1 px-3.5 py-2 rounded-xl bg-wineDeep border border-lotusBlush/40 text-xs text-ivoryCream" />
+          <button id="copy-guest-link-btn" type="button"
+                  class="px-4 py-2 rounded-xl bg-gradient-to-r from-roseVibrant to-goldAntique text-white font-semibold text-xs hover:brightness-110">
+            Copy Link
+          </button>
+        </div>
+        <p id="generated-link-preview" class="text-[11px] text-lotusBlush/85 break-all bg-wineDeep/70 p-2.5 rounded-lg border border-lotusBlush/25"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Pill -->
+  <div id="toast-msg" class="fixed bottom-5 right-5 z-50 hidden px-4 py-2.5 rounded-full bg-plumRoyal border border-goldChampagne text-goldChampagne text-xs font-medium shadow-roseGlow">
+    Updated!
+  </div>
+
+  <!-- ==========================================================================
+       6. APPLICATION LOGIC
+       ========================================================================== -->
+  <script>
+    function openLightbox(imgId, captionText) {
+      const srcImg = document.getElementById(imgId);
+      const modal = document.getElementById("lightbox-modal");
+      if (!srcImg || !modal) return;
+      document.getElementById("lightbox-img").src = srcImg.src;
+      document.getElementById("lightbox-caption").textContent = captionText;
+      modal.classList.remove("hidden");
+    }
+
+    function closeLightbox() {
+      const modal = document.getElementById("lightbox-modal");
+      if (modal) modal.classList.add("hidden");
+    }
+
+    (function () {
+      "use strict";
+
+      function showToast(text) {
+        const toast = document.getElementById("toast-msg");
+        if (!toast) return;
+        toast.textContent = text;
+        toast.classList.remove("hidden");
+        clearTimeout(window.__toastTimer);
+        window.__toastTimer = setTimeout(() => toast.classList.add("hidden"), 2800);
+      }
+
+      /* Ambient Floating Petals */
+      function initFloatingPetals() {
+        const layer = document.getElementById("petals-layer");
+        if (!layer) return;
+        const symbols = ["🌸", "🪷", "✨"];
+        for (let i = 0; i < 12; i++) {
+          const el = document.createElement("span");
+          el.className = "floating-petal";
+          el.textContent = symbols[i % symbols.length];
+          el.style.left = `${Math.random() * 96}vw`;
+          el.style.fontSize = `${12 + Math.random() * 10}px`;
+          el.style.animationDuration = `${12 + Math.random() * 10}s`;
+          el.style.animationDelay = `${Math.random() * 10}s`;
+          layer.appendChild(el);
+        }
+      }
+
+      /* Apply Settings to UI */
+      function applySettingsToUI() {
+        const s = INVITE_SETTINGS;
+        const setText = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+        setText("ui-bride-title", s.brideTitle);
+        setText("ui-bride-en", s.brideEnglish);
+        setText("ui-bride-card-title", s.brideTitle);
+        setText("ui-bride-lineage", s.brideLineage);
+        setText("ui-bride-parents", s.brideParents);
+        setText("ui-bride-origin", s.brideOrigin);
+
+        setText("ui-groom-title", s.groomTitle);
+        setText("ui-groom-en", s.groomEnglish);
+        setText("ui-groom-card-title", s.groomTitle);
+        setText("ui-groom-lineage", s.groomLineage);
+        setText("ui-groom-parents", s.groomParents);
+        setText("ui-groom-origin", s.groomOrigin);
+
+        setText("ui-venue-name", s.venueNameMarathi);
+        setText("ui-venue-address-mr", s.venueAddressMarathi);
+        setText("ui-venue-address-en", s.venueAddressEnglish);
+        setText("ui-residence", s.residenceAddressMarathi);
+        setText("ui-c1-name", s.contact1Name);
+        setText("ui-c1-phone", s.contact1Phone);
+        setText("ui-c2-name", s.contact2Name);
+        setText("ui-c2-phone", s.contact2Phone);
+
+        const mapsLink = document.getElementById("ui-maps-btn");
+        if (mapsLink && s.googleMapsUrl) mapsLink.href = s.googleMapsUrl;
+
+        const c1Link = document.getElementById("ui-c1-phone");
+        const c2Link = document.getElementById("ui-c2-phone");
+        if (c1Link) c1Link.href = `tel:+91${s.contact1Phone}`;
+        if (c2Link) c2Link.href = `tel:+91${s.contact2Phone}`;
+
+        const img1 = document.getElementById("couple-img-1");
+        const img2 = document.getElementById("couple-img-2");
+        if (img1 && s.photo1) img1.src = s.photo1;
+        if (img2 && s.photo2) img2.src = s.photo2;
+      }
+
+      /* URL Parameter Personalization (?to=GuestName) */
+      const urlParams = new URLSearchParams(window.location.search);
+      const rawGuest = urlParams.get("to");
+      const guestName = rawGuest && rawGuest.trim().length > 0 ? rawGuest.trim() : null;
+
+      if (guestName) {
+        document.getElementById("curtain-guest-badge").textContent = `सस्नेह निमंत्रण • ${guestName}`;
+        document.getElementById("header-guest-name").innerHTML = `निमंत्रित: <span class="text-goldChampagne font-semibold">${guestName}</span>`;
+      }
+
+      /* Google Calendar & .ICS Builders */
+      const calBtn = document.getElementById("google-calendar-btn");
+      if (calBtn) {
+        const title = encodeURIComponent("शुभविवाह: चि. सौ. का. अनुष्का & चि. आदित्य (Anushka & Aaditya Wedding)");
+        const details = encodeURIComponent("सस्नेह निमंत्रण — चि. सौ. का. अनुष्का आणि चि. आदित्य यांचा शुभविवाह सोहळा. सायंकाळी ६:३० वाजता.");
+        const location = encodeURIComponent("Royal Palace Lawns, MG Road, Kothrud, Pune - 411038");
+        calBtn.href = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=20270221T130000Z/20270221T170000Z&details=${details}&location=${location}`;
+      }
+
+      const icsBtn = document.getElementById("download-ics-btn");
+      if (icsBtn) {
+        icsBtn.addEventListener("click", () => {
+          const icsContent = [
+            "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Royal Wedding Sample//EN",
+            "BEGIN:VEVENT", "DTSTART:20270221T130000Z", "DTEND:20270221T170000Z",
+            "SUMMARY:शुभविवाह: चि. सौ. का. अनुष्का & चि. आदित्य (Wedding)",
+            "DESCRIPTION:सस्नेह निमंत्रण — चि. सौ. का. अनुष्का आणि चि. आदित्य यांचा शुभविवाह सोहळा (सायंकाळी ६:३० वा.)",
+            "LOCATION:Royal Palace Lawns, MG Road, Kothrud, Pune - 411038",
+            "END:VEVENT", "END:VCALENDAR"
+          ].join("\r\n");
+          const blob = new Blob([icsContent], { type: "text/calendar;charset=utf-8" });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = url;
+          a.download = "Royal-Wedding-Invitation.ics";
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          showToast("Calendar invite (.ics) downloaded!");
+        });
+      }
+
+      /* Audio Engine (Default MP3 + Seamless Santoor/Sitar Synth Fallback) */
+      class RoyalAudioEngine {
+        constructor() {
+          this.ctx = null;
+          this.isPlaying = false;
+          this.intervalId = null;
+          this.mp3Player = document.getElementById("bg-mp3-player");
+          this.useCustomMp3 = Boolean(INVITE_SETTINGS.customSongUrl);
+          if (this.useCustomMp3 && this.mp3Player) {
+            this.mp3Player.src = INVITE_SETTINGS.customSongUrl;
+            this.mp3Player.addEventListener("error", () => {
+              this.useCustomMp3 = false;
+              if (this.isPlaying) this.startSynthLoop();
+            });
+          }
+        }
+        setCustomAudioFile(objectUrl) {
+          this.stopSynth();
+          this.useCustomMp3 = true;
+          this.mp3Player.src = objectUrl;
+          if (this.isPlaying) {
+            this.mp3Player.play().catch(() => this.startSynthLoop());
+          }
+        }
+        ensureContext() {
+          if (!this.ctx) {
+            const AudioCtx = window.AudioContext || window.webkitAudioContext;
+            this.ctx = new AudioCtx();
+          }
+          if (this.ctx.state === "suspended") this.ctx.resume();
+        }
+        playSparkleChime() {
+          try {
+            this.ensureContext();
+            const now = this.ctx.currentTime;
+            [523.25, 659.25, 783.99, 987.77, 1046.50].forEach((f, idx) => {
+              const osc = this.ctx.createOscillator();
+              const gain = this.ctx.createGain();
+              osc.type = "sine";
+              osc.frequency.setValueAtTime(f, now + idx * 0.085);
+              gain.gain.setValueAtTime(0.0001, now + idx * 0.085);
+              gain.gain.exponentialRampToValueAtTime(0.11, now + idx * 0.085 + 0.03);
+              gain.gain.exponentialRampToValueAtTime(0.0001, now + idx * 0.085 + 1.45);
+              osc.connect(gain); gain.connect(this.ctx.destination);
+              osc.start(now + idx * 0.085); osc.stop(now + idx * 0.085 + 1.5);
+            });
+          } catch (e) {}
+        }
+        playSantoorNote(freq, duration = 2.4, volume = 0.055) {
+          if (!this.ctx || !this.isPlaying) return;
+          const now = this.ctx.currentTime;
+          [1, 1.003].forEach((ratio, i) => {
+            const osc = this.ctx.createOscillator();
+            const gain = this.ctx.createGain();
+            osc.type = i === 0 ? "triangle" : "sine";
+            osc.frequency.setValueAtTime(freq * ratio, now);
+            gain.gain.setValueAtTime(0.0001, now);
+            gain.gain.exponentialRampToValueAtTime(volume, now + 0.025);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+            osc.connect(gain); gain.connect(this.ctx.destination);
+            osc.start(now); osc.stop(now + duration + 0.05);
+          });
+        }
+        startSynthLoop() {
+          this.ensureContext();
+          const notes = [261.63, 293.66, 329.63, 369.99, 392.00, 440.00, 493.88, 523.25, 493.88, 392.00, 329.63, 293.66];
+          let step = 0;
+          this.intervalId = setInterval(() => {
+            if (!this.isPlaying) return;
+            this.playSantoorNote(notes[step % notes.length], 2.3, 0.055);
+            if (step % 6 === 0) {
+              this.playSantoorNote(130.81, 4.2, 0.03);
+              this.playSantoorNote(196.00, 4.2, 0.022);
+            }
+            step++;
+          }, 700);
+        }
+        stopSynth() {
+          if (this.intervalId) { clearInterval(this.intervalId); this.intervalId = null; }
+        }
+        start() {
+          this.isPlaying = true;
+          this.updateUI();
+          if (this.useCustomMp3 && this.mp3Player) {
+            this.mp3Player.play().catch(() => {
+              if (this.isPlaying) this.startSynthLoop();
+            });
+          } else {
+            this.startSynthLoop();
+          }
+        }
+        toggle() {
+          if (this.isPlaying) {
+            this.isPlaying = false;
+            this.stopSynth();
+            if (this.mp3Player) this.mp3Player.pause();
+          } else {
+            this.start();
+          }
+          this.updateUI();
+        }
+        updateUI() {
+          const icon = document.getElementById("audio-icon");
+          const label = document.getElementById("audio-label");
+          if (icon) icon.textContent = this.isPlaying ? "🎶" : "🔇";
+          if (label) label.textContent = this.isPlaying ? "Music On" : "Music Off";
+        }
+      }
+
+      const audioEngine = new RoyalAudioEngine();
+      document.getElementById("audio-toggle-btn").addEventListener("click", () => audioEngine.toggle());
+
+      /* Three.js 3D Royal Rose-Gold Medallion Reveal */
+      let isInviteOpened = false;
+      function initThreePalaceReveal() {
+        const canvas = document.getElementById("palace-canvas");
+        const overlay = document.getElementById("intro-overlay");
+        const lightBurst = document.getElementById("intro-light-burst");
+        const openBtn = document.getElementById("open-invite-btn");
+
+        const ganpatiTrigger = document.getElementById("ganpati-open-trigger");
+
+        function triggerOpen() {
+          if (isInviteOpened) return;
+          isInviteOpened = true;
+          audioEngine.playSparkleChime();
+          audioEngine.start();
+          lightBurst.style.opacity = "0.98";
+          document.getElementById("tap-prompt-container").style.opacity = "0";
+          openBtn.classList.remove("pointer-events-auto");
+          openBtn.classList.add("pointer-events-none");
+          if (ganpatiTrigger) {
+            ganpatiTrigger.classList.remove("pointer-events-auto");
+            ganpatiTrigger.classList.add("pointer-events-none");
+          }
+          canvas.classList.add("pointer-events-none");
+          setTimeout(() => overlay.classList.add("opened"), 650);
+          setTimeout(() => { overlay.style.display = "none"; }, 1850);
+        }
+        openBtn.addEventListener("click", triggerOpen);
+        canvas.addEventListener("click", triggerOpen);
+        if (ganpatiTrigger) ganpatiTrigger.addEventListener("click", triggerOpen);
+
+        if (!canvas || typeof THREE === "undefined") return;
+
+        const scene = new THREE.Scene();
+        scene.fog = new THREE.FogExp2(0x19050f, 0.045);
+        const camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.1, 100);
+        camera.position.set(0, 0, 8.5);
+        const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+
+        scene.add(new THREE.AmbientLight(0x5c1438, 1.05));
+        const coreLight = new THREE.PointLight(0xf5c76b, 1.4, 25); coreLight.position.set(0, 0.3, 3.8); scene.add(coreLight);
+        const rimLight = new THREE.PointLight(0xe84a7f, 1.2, 22); rimLight.position.set(-3.5, 2.8, 2.5); scene.add(rimLight);
+
+        const group = new THREE.Group(); scene.add(group);
+        const goldMat = new THREE.MeshStandardMaterial({ color: 0xf5c76b, metalness: 0.85, roughness: 0.2 });
+        const mirrorMat = new THREE.MeshStandardMaterial({ color: 0x8a1244, metalness: 0.65, roughness: 0.16 });
+        const petalMat = new THREE.MeshStandardMaterial({ color: 0xff85a8, metalness: 0.45, roughness: 0.28 });
+
+        group.add(new THREE.Mesh(new THREE.TorusGeometry(2.15, 0.06, 16, 72), goldMat));
+        const petals = new THREE.Group();
+        for (let i = 0; i < 16; i++) {
+          const a = (i / 16) * Math.PI * 2;
+          const p = new THREE.Mesh(new THREE.OctahedronGeometry(0.23, 0), i % 2 === 0 ? goldMat : petalMat);
+          p.position.set(Math.cos(a) * 2.15, Math.sin(a) * 2.15, 0);
+          p.rotation.z = a;
+          petals.add(p);
+        }
+        group.add(petals);
+        const disc = new THREE.Mesh(new THREE.CylinderGeometry(1.85, 1.85, 0.12, 64), mirrorMat);
+        disc.rotation.x = Math.PI / 2; group.add(disc);
+        const inner = new THREE.Mesh(new THREE.TorusGeometry(1.45, 0.04, 16, 64), goldMat);
+        inner.position.z = 0.09; group.add(inner);
+        const jewel = new THREE.Mesh(new THREE.OctahedronGeometry(0.58, 1), goldMat);
+        jewel.position.z = 0.24; group.add(jewel);
+
+        const pGeo = new THREE.BufferGeometry();
+        const pos = new Float32Array(180 * 3);
+        for (let i = 0; i < pos.length; i += 3) {
+          pos[i] = (Math.random() - 0.5) * 14;
+          pos[i + 1] = (Math.random() - 0.5) * 14;
+          pos[i + 2] = (Math.random() - 0.5) * 8;
+        }
+        pGeo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+        const dust = new THREE.Points(pGeo, new THREE.PointsMaterial({ color: 0xffb3c6, size: 0.075, transparent: true, opacity: 0.8 }));
+        scene.add(dust);
+
+        window.addEventListener("resize", () => {
+          camera.aspect = window.innerWidth / window.innerHeight;
+          camera.updateProjectionMatrix();
+          renderer.setSize(window.innerWidth, window.innerHeight);
+        });
+
+        let progress = 0;
+        const clock = new THREE.Clock();
+        function animate() {
+          if (overlay.classList.contains("opened") && progress >= 1) return;
+          requestAnimationFrame(animate);
+          const t = clock.getElapsedTime();
+          petals.rotation.z = t * 0.15;
+          jewel.rotation.y = t * 0.65;
+          dust.rotation.y = t * 0.045;
+          if (isInviteOpened) {
+            progress = Math.min(1, progress + 0.025);
+            camera.position.z = 8.5 - progress * 4.8;
+            group.scale.setScalar(1 + progress * 0.45);
+          }
+          renderer.render(scene, camera);
+        }
+        animate();
+      }
+
+      /* Live Countdown */
+      function initCountdown() {
+        const target = new Date(INVITE_SETTINGS.weddingDateISO).getTime();
+        function tick() {
+          const diff = Math.max(0, target - Date.now());
+          document.getElementById("cd-days").textContent = String(Math.floor(diff / 86400000)).padStart(2, "0");
+          document.getElementById("cd-hours").textContent = String(Math.floor((diff / 3600000) % 24)).padStart(2, "0");
+          document.getElementById("cd-mins").textContent = String(Math.floor((diff / 60000) % 60)).padStart(2, "0");
+          document.getElementById("cd-secs").textContent = String(Math.floor((diff / 1000) % 60)).padStart(2, "0");
+        }
+        tick();
+        setInterval(tick, 1000);
+      }
+
+      /* Scroll Reveal */
+      function initScrollReveal() {
+        const obs = new IntersectionObserver((entries) => {
+          entries.forEach((e) => { if (e.isIntersecting) e.target.classList.add("is-visible"); });
+        }, { threshold: 0.12 });
+        document.querySelectorAll(".reveal-section").forEach((s) => obs.observe(s));
+      }
+
+      /* Admin / Customizer Drawer */
+      function initStudioTools() {
+        const drawer = document.getElementById("studio-drawer");
+        document.getElementById("studio-toggle-btn").addEventListener("click", () => drawer.classList.remove("hidden"));
+        document.getElementById("studio-close-btn").addEventListener("click", () => drawer.classList.add("hidden"));
+        if (urlParams.get("admin") === "1") drawer.classList.remove("hidden");
+
+        document.getElementById("edit-bride-title").value = INVITE_SETTINGS.brideTitle;
+        document.getElementById("edit-groom-title").value = INVITE_SETTINGS.groomTitle;
+        document.getElementById("edit-venue-name").value = INVITE_SETTINGS.venueNameMarathi;
+
+        document.getElementById("save-admin-settings-btn").addEventListener("click", () => {
+          INVITE_SETTINGS.brideTitle = document.getElementById("edit-bride-title").value.trim() || INVITE_SETTINGS.brideTitle;
+          INVITE_SETTINGS.groomTitle = document.getElementById("edit-groom-title").value.trim() || INVITE_SETTINGS.groomTitle;
+          INVITE_SETTINGS.venueNameMarathi = document.getElementById("edit-venue-name").value.trim() || INVITE_SETTINGS.venueNameMarathi;
+          localStorage.setItem("royal_wedding_sample_invite_v1", JSON.stringify(INVITE_SETTINGS));
+          applySettingsToUI();
+          showToast("Wedding details saved!");
+        });
+
+        document.getElementById("upload-photo-1").addEventListener("change", (e) => {
+          const f = e.target.files[0];
+          if (f) { document.getElementById("couple-img-1").src = URL.createObjectURL(f); showToast("Photo 1 updated!"); }
+        });
+        document.getElementById("upload-photo-2").addEventListener("change", (e) => {
+          const f = e.target.files[0];
+          if (f) { document.getElementById("couple-img-2").src = URL.createObjectURL(f); showToast("Photo 2 updated!"); }
+        });
+        document.getElementById("upload-song").addEventListener("change", (e) => {
+          const f = e.target.files[0];
+          if (f) {
+            audioEngine.setCustomAudioFile(URL.createObjectURL(f));
+            if (!audioEngine.isPlaying) audioEngine.start();
+            showToast(`Now Playing: ${f.name}`);
+          }
+        });
+
+        const input = document.getElementById("guest-link-input");
+        const preview = document.getElementById("generated-link-preview");
+        function updateLink() {
+          const base = window.location.origin + window.location.pathname;
+          const url = `${base}?to=${encodeURIComponent(input.value.trim() || "Sharma Family")}`;
+          preview.textContent = url;
+          return url;
+        }
+        input.addEventListener("input", updateLink);
+        updateLink();
+        document.getElementById("copy-guest-link-btn").addEventListener("click", () => {
+          const temp = document.createElement("input");
+          temp.value = updateLink();
+          document.body.appendChild(temp);
+          temp.select();
+          document.execCommand("copy");
+          document.body.removeChild(temp);
+          showToast("Personalized guest link copied!");
+        });
+      }
+
+      window.addEventListener("load", () => {
+        applySettingsToUI();
+        initFloatingPetals();
+        initThreePalaceReveal();
+        initCountdown();
+        initScrollReveal();
+        initStudioTools();
+      });
+    })();
+  </script>
+</body>
+</html>
